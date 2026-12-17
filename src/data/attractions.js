@@ -1,0 +1,38 @@
+export const attractions = [
+  {
+    id: 1,
+    name: "Senso-ji Temple",
+    city: "Tokyo",
+    address: "Asakusa, Taito City, Tokyo, Japan",
+    latitude: 35.7148,
+    longitude: 139.7967,
+    description: "A historic Buddhist temple in Tokyo.",
+  },
+  {
+    id: 2,
+    name: "Shibuya Crossing",
+    city: "Tokyo",
+    address: "Shibuya City, Tokyo, Japan",
+    latitude: 35.6595,
+    longitude: 139.7005,
+    description: "One of Tokyo's most famous pedestrian crossings.",
+  },
+  {
+    id: 3,
+    name: "Fushimi Inari Taisha",
+    city: "Kyoto",
+    address: "Fushimi Ward, Kyoto, Japan",
+    latitude: 34.9671,
+    longitude: 135.7727,
+    description: "Famous for its thousands of red torii gates.",
+  },
+  {
+    id: 4,
+    name: "Gion",
+    city: "Kyoto",
+    address: "Gion, Higashiyama Ward, Kyoto, Japan",
+    latitude: 35.0037,
+    longitude: 135.7788,
+    description: "A traditional district known for its historic streets.",
+  },
+];
